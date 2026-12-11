@@ -9,7 +9,7 @@ export default defineConfig(({ mode }) => ({
     workersDev: mode === 'protected',
     previewUrls: false,
     assets: { runWorkerFirst: true },
-    env: { AI: bindings.ai() },
+    env: { AI: bindings.ai(), ASSETS: bindings.assets() },
     unsafe: { metadata: { keep_bindings: ['secret_text', 'plain_text'] } },
     observability: { enabled: true, traces: { enabled: true } },
   },
