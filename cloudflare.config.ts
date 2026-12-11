@@ -8,7 +8,7 @@ export default defineConfig(({ mode }) => ({
     compatibilityFlags: ['nodejs_compat', 'fetch_redirect_error'],
     workersDev: mode === 'protected',
     previewUrls: false,
-    assets: { runWorkerFirst: ['/api/ai/*'] },
+    assets: { runWorkerFirst: true },
     env: { AI: bindings.ai() },
     unsafe: { metadata: { keep_bindings: ['secret_text', 'plain_text'] } },
     observability: { enabled: true, traces: { enabled: true } },
